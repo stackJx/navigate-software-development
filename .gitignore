@@ -1,3 +1,6 @@
 .idea/
 tests/.runs/
 __pycache__/
+.commandcode/
+.ccgui/
+.claude/settings.local.json
